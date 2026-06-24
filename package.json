@@ -1,0 +1,10 @@
+{
+  "name": "git-innovations-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix The-innovations-website run dev --",
+    "build": "npm --prefix The-innovations-website run build --",
+    "start": "npm --prefix The-innovations-website run start --",
+    "lint": "npm --prefix The-innovations-website run lint --"
+  }
+}
